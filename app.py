@@ -8,7 +8,7 @@ from langchain_core.prompts import ChatPromptTemplate
 app = Flask(__name__)
 
 # Set your API key
-os.environ["OPENROUTER_API_KEY"] = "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"
+os.environ["OPENROUTER_API_KEY"] = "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"
 
 # Initialize model
 model = init_chat_model(
